@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://gaoyull3.github.io/wangmeijuzhu/sitemap.xml
